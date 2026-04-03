@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.exe
+*.ilk
+*.log
+*.tlog
+*.idb
+*.dll
+*.exp
+*.lib
+*.obj
+*.iobj
+*.ipdb
+*.iobj
